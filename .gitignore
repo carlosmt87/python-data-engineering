@@ -1,0 +1,18 @@
+# Environments
+.venv/
+anaconda3/
+envs/
+.conda/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local Data (optional but recommended)
+*.csv
+*.json
+!sample_data/ 
